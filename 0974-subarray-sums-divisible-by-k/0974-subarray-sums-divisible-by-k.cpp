@@ -9,7 +9,7 @@ public:
         for(int i=0;i<n;i++){
             sum += nums[i];
             int ques = sum % k;
-            if(ques < 0) ques = k+ques;
+            if(ques < 0) ques = k + ques;
             if(mp[ques] != 0) ans += mp[ques];
             mp[ques]++;
             
