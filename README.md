@@ -1,5 +1,19 @@
-# leetcode-submissions
-Collection of LeetCode questions to ace the coding interview! - Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)
+# LeetCode · C++ solutions
+
+[Browse 82 archived submissions](SOLUTIONS.md) · [Read the comparison](practice/compare.cpp)
+
+## Longest substring without repeated characters
+
+The original sliding window shrinks one character at a time. The comparison jumps past the previous occurrence of a byte. Both run in O(n) time. Keeping the left boundary monotonic handles inputs such as `abba`.
+
+Run the comparison against the archived submission from the repository root with a C++17 compiler.
+
+```sh
+g++ -std=c++17 practice/compare.cpp -o compare
+./compare
+```
+
+The index is a snapshot. LeetHub maintains the submission folders.
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
