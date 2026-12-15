@@ -1,35 +1,30 @@
 class Solution {
 public:
     vector<vector<int>> insert(vector<vector<int>>& intervals, vector<int>& newInterval) {
-        
+
         vector<vector<int>> ans;
-        intervals.push_back(newInterval);
         int n = intervals.size();
-        sort(intervals.begin(),intervals.end());
-        int start1 = intervals[0][0];
-        int end1 = intervals[0][1];
+        int i = 0;
 
-        for(int i=1;i<n;i++){
-            
-            int start2 = intervals[i][0];
-            int end2 = intervals[i][1];
-
-            if(end1 >= start2){
-
-                end1 = max(end1,end2);
-            }
-
-            else{
-                ans.push_back({start1,end1});
-                start1 = start2;
-                end1 = end2;
-            }
+        while(i < n && intervals[i][1] < newInterval[0]){
+            ans.push_back(intervals[i]);
+            i++;
         }
 
-        ans.push_back({start1,end1});
+        while(i < n && intervals[i][0] <= newInterval[1]){
+            newInterval[0] = min(intervals[i][0],newInterval[0]);
+            newInterval[1] = max(intervals[i][1],newInterval[1]);
+            i++;
+        }
+        ans.push_back(newInterval);
+
+        while(i < n){
+            ans.push_back(intervals[i]);
+            i++;
+        }
+
         return ans;
+
         
-
-
     }
 };
