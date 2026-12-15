@@ -3,7 +3,7 @@ public:
     vector<vector<int>> insert(vector<vector<int>>& intervals, vector<int>& newInterval) {
         
         vector<vector<int>> ans;
-        intervals.push_back({newInterval});
+        intervals.push_back(newInterval);
         int n = intervals.size();
         sort(intervals.begin(),intervals.end());
         int start1 = intervals[0][0];
