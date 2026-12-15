@@ -24,6 +24,7 @@ The index is a snapshot. LeetHub maintains the submission folders.
 | [0016-3sum-closest](https://github.com/csequenc/leetcode-submissions/tree/main/0016-3sum-closest/) | Medium |
 | [0053-maximum-subarray](https://github.com/csequenc/leetcode-submissions/tree/main/0053-maximum-subarray/) | Medium |
 | [0056-merge-intervals](https://github.com/csequenc/leetcode-submissions/tree/main/0056-merge-intervals/) | Medium |
+| [0057-insert-interval](https://github.com/csequenc/leetcode-submissions/tree/main/0057-insert-interval/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/csequenc/leetcode-submissions/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/csequenc/leetcode-submissions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/csequenc/leetcode-submissions/tree/main/0152-maximum-product-subarray/) | Medium |
