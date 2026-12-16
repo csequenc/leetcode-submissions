@@ -41,6 +41,7 @@ The index is a snapshot. LeetHub maintains the submission folders.
 | [0918-maximum-sum-circular-subarray](https://github.com/csequenc/leetcode-submissions/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/csequenc/leetcode-submissions/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/csequenc/leetcode-submissions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [0986-interval-list-intersections](https://github.com/csequenc/leetcode-submissions/tree/main/0986-interval-list-intersections/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/csequenc/leetcode-submissions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/csequenc/leetcode-submissions/tree/main/1186-maximum-subarray-sum-with-one-deletion/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/csequenc/leetcode-submissions/tree/main/1480-running-sum-of-1d-array/) | Easy |
@@ -58,6 +59,7 @@ The index is a snapshot. LeetHub maintains the submission folders.
 | [0287-find-the-duplicate-number](https://github.com/csequenc/leetcode-submissions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/csequenc/leetcode-submissions/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/csequenc/leetcode-submissions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [0986-interval-list-intersections](https://github.com/csequenc/leetcode-submissions/tree/main/0986-interval-list-intersections/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -188,4 +190,8 @@ The index is a snapshot. LeetHub maintains the submission folders.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/csequenc/leetcode-submissions/tree/main/0056-merge-intervals/) | Medium |
+## Sweep Line
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0986-interval-list-intersections](https://github.com/csequenc/leetcode-submissions/tree/main/0986-interval-list-intersections/) | Medium |
 <!---LeetCode Topics End-->
