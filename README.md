@@ -46,6 +46,7 @@ The index is a snapshot. LeetHub maintains the submission folders.
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/csequenc/leetcode-submissions/tree/main/1186-maximum-subarray-sum-with-one-deletion/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/csequenc/leetcode-submissions/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/csequenc/leetcode-submissions/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/csequenc/leetcode-submissions/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -144,6 +145,7 @@ The index is a snapshot. LeetHub maintains the submission folders.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0287-find-the-duplicate-number](https://github.com/csequenc/leetcode-submissions/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/csequenc/leetcode-submissions/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -152,6 +154,7 @@ The index is a snapshot. LeetHub maintains the submission folders.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0202-happy-number](https://github.com/csequenc/leetcode-submissions/tree/main/0202-happy-number/) | Easy |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/csequenc/leetcode-submissions/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -194,4 +197,16 @@ The index is a snapshot. LeetHub maintains the submission folders.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0986-interval-list-intersections](https://github.com/csequenc/leetcode-submissions/tree/main/0986-interval-list-intersections/) | Medium |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/csequenc/leetcode-submissions/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/csequenc/leetcode-submissions/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/csequenc/leetcode-submissions/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 <!---LeetCode Topics End-->
